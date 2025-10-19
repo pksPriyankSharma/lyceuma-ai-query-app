@@ -1,0 +1,36 @@
+# React / Node
+node_modules/
+build/
+.DS_Store
+coverage/
+*.log
+
+# VS Code
+.vscode/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+env/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# Editor/IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python / Virtual Environments
+venv/
+.venv/
+env/
+*.pyc
+__pycache__/
+.env
+
